@@ -694,6 +694,7 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 --- !u!1001 &626152312
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1433,3 +1434,5 @@ SceneRoots:
 >>>>>>> 99ab4dda84c17e05b011154d3f07e930492e3a94
 =======
 >>>>>>> parent of a80793e (Made game objects)
+=======
+>>>>>>> parent of 7984d1d (Reapply "Made game objects")
